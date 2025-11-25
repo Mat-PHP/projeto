@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - Luxe Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">LUXE STORE</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="masculino.html">Masculino</a>
+                <a href="feminino.html">Feminino</a>
+                <a href="acessorios.html">Acessórios</a>
+            </div>
+            <div class="nav-icons">
+                <a href="login.html">Login</a>
+                <a href="carrinho.html" class="cart-icon" style="color: var(--primary-color);">
+                    🛒
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="cart-container">
+        <h2 style="margin-bottom: 2rem; color: var(--primary-dark);">Seu Carrinho</h2>
+
+        <!-- Item 1 -->
+        <div class="cart-item">
+            <img src="img/male.png" alt="Produto">
+            <div class="item-details">
+                <h3>Camiseta Casual Premium</h3>
+                <p>Tamanho: M</p>
+            </div>
+            <div class="item-price">R$ 129,90</div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="cart-item">
+            <img src="img/accessory.png" alt="Produto">
+            <div class="item-details">
+                <h3>Relógio de Luxo Gold</h3>
+                <p>Cor: Dourado</p>
+            </div>
+            <div class="item-price">R$ 899,90</div>
+        </div>
+
+        <div class="cart-summary">
+            <p>Subtotal: R$ 1.029,80</p>
+            <p>Frete: Grátis</p>
+            <div class="total-price">Total: R$ 1.029,80</div>
+            <a href="#modal-success" class="btn" style="text-decoration: none;">Finalizar Compra</a>
+        </div>
+    </div>
+
+    <!-- Modal de Sucesso -->
+    <div id="modal-success" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-modal">&times;</a>
+            <div class="success-icon">✓</div>
+            <h3>Compra realizada com sucesso!</h3>
+            <p style="margin-top: 1rem; color: #666;">Obrigado por comprar na Luxe Store. Você receberá um e-mail com os
+                detalhes do pedido.</p>
+            <a href="index.html" class="btn" style="margin-top: 2rem;">Continuar Comprando</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>LUXE STORE</h4>
+                <p>Sua loja de moda premium online.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="masculino.html">Masculino</a></li>
+                    <li><a href="feminino.html">Feminino</a></li>
+                    <li><a href="acessorios.html">Acessórios</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Ajuda</h4>
+                <ul>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Luxe Store. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
